@@ -45,7 +45,7 @@ export const CHI_Y2 = {
   unitWord: "單元",
   title: "閱讀策略與資料檢索",
   lead: "掌握預測、推論、摘要三大閱讀理解策略，並學會查字典、讀圖表與數位關鍵字檢索技巧！",
-  examTabNote: "8 題素養練習",
+  examTabNote: "4 題素養練習",
   media: {
     ...mediaPaths("c08", "c08_library_search.jpg"),
     audioDesc: "面對長長的會考素養題別害怕！學會預測、推論、摘要與精準關鍵字檢索，閱讀力瞬間升級！",

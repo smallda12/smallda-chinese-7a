@@ -44,7 +44,7 @@ export const CHI_L02 = {
   unitWord: "課",
   title: "生之歌選",
   lead: "透過杏林子〈一顆珍珠〉與〈手的故事〉，學習「藉事說理」手法，看見逆境中的希望與助人之美。",
-  examTabNote: "8 題素養練習",
+  examTabNote: "4 題素養練習",
   media: {
     ...mediaPaths("c02", "c02_sprout_hope.jpg"),
     audioDesc: "杏林子用自己與病痛共舞的生命故事告訴我們：沙礫也能變成珍珠，伸出雙手就能溫暖世界！",

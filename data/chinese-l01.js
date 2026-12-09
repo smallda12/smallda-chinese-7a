@@ -44,7 +44,7 @@ export const CHI_L01 = {
   unitWord: "課",
   title: "夏夜",
   lead: "跟隨詩人楊喚的童心視角，透過擬人與轉化修辭，感受夏夜從熱鬧到靜謐的溫柔節奏。",
-  examTabNote: "8 題素養練習",
+  examTabNote: "4 題素養練習",
   media: {
     ...mediaPaths("c01", "c01_summer_night.jpg"),
     audioDesc: "跟著楊喚的童詩視角，體會滿天珍珠與銀幣的夏夜之美，一次搞懂擬人、譬喻與以動襯靜！",

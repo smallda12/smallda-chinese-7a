@@ -44,7 +44,7 @@ export const CHI_L08 = {
   unitWord: "課",
   title: "紙船印象",
   lead: "跟著「田莊作家」洪醒夫重溫雨天放紙船的童年樂趣，從過眼雲煙與熱鐵烙膚的對比中，體會深沉無私的母愛。",
-  examTabNote: "8 題素養練習",
+  examTabNote: "4 題素養練習",
   media: {
     ...mediaPaths("c10", "c10_paper_boats.jpg"),
     audioDesc: "久雨讓農人發愁，母親卻微笑摺出一艘艘紙船！一起品味洪醒夫〈紙船印象〉的排比與母愛光輝。",

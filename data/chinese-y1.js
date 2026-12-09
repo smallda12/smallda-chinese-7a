@@ -44,7 +44,7 @@ export const CHI_Y1 = {
   unitWord: "單元",
   title: "標點符號使用法",
   lead: "搞懂「大敗甲班 vs 大敗，甲班」的斷句威力，精通書名號、分號、引號、夾注號等十四種標點符號！",
-  examTabNote: "8 題素養練習",
+  examTabNote: "4 題素養練習",
   media: {
     ...mediaPaths("c04", "c04_punctuation_desk.jpg"),
     audioDesc: "少了一個逗號，冠軍就換人當！一次釐清書名號與篇名號、分號與頓號、問號陷阱與引號層次！",

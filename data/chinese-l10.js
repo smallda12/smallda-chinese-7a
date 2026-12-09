@@ -44,7 +44,7 @@ export const CHI_L10 = {
   unitWord: "課",
   title: "鬧元宵",
   lead: "跟著朱天衣在「閱讀派對」裡重遊元宵夜，用精確動詞捕捉舞龍與提燈籠的熱鬧，感受歲時民俗的團圓溫度。",
-  examTabNote: "8 題素養練習",
+  examTabNote: "4 題素養練習",
   media: {
     ...mediaPaths("c12", "c12_lantern_festival.jpg"),
     audioDesc: "小時候既怕年假結束、又忍不住被舞龍和湯圓吸引！跟著朱天衣感受《鬧元宵》的動感筆觸與民俗之美！",

@@ -44,7 +44,7 @@ export const CHI_L05 = {
   unitWord: "課",
   title: "論語選",
   lead: "走進《論語》的千年智慧，從「學而時習之」「三人行必有我師」到「己所不欲，勿施於人」，讀懂學習、自省與恕道。",
-  examTabNote: "8 題素養練習",
+  examTabNote: "4 題素養練習",
   media: {
     ...mediaPaths("c06", "c06_confucius_academy.jpg"),
     audioDesc: "為什麼說「學而時習之，不亦說乎」？「三人行」真的是剛好三個人嗎？一起讀懂《論語選》三則經典！",

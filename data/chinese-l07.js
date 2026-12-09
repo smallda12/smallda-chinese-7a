@@ -44,7 +44,7 @@ export const CHI_L07 = {
   unitWord: "課",
   title: "兒時記趣",
   lead: "走進清代沈復的《浮生六記》，用「細察紋理＋想像力」體驗觀蚊如鶴、神遊草叢與驅蝦蟆的物外之趣！",
-  examTabNote: "8 題素養練習",
+  examTabNote: "4 題素養練習",
   media: {
     ...mediaPaths("c09", "c09_childhood_garden.jpg"),
     audioDesc: "蹲在草叢旁看螞蟻打架，把蚊子想像成白鶴飛舞！「項為之強」到底怎麼讀？一起探索沈復的物外之趣！",

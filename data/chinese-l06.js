@@ -44,7 +44,7 @@ export const CHI_L06 = {
   unitWord: "課",
   title: "那默默的一群",
   lead: "認識張騰蛟對清晨清道夫的真摯讚頌，學習「層遞」與「映襯」修辭，培養對基層工作者的感恩之心。",
-  examTabNote: "8 題素養練習",
+  examTabNote: "4 題素養練習",
   media: {
     ...mediaPaths("c07", "c07_street_sweepers.jpg"),
     audioDesc: "清晨街燈還沒熄滅，誰已經悄悄擦亮了整座城市？一起認識《那默默的一群》裡的無名英雄！",

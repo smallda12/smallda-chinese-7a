@@ -44,7 +44,7 @@ export const CHI_L04 = {
   unitWord: "課",
   title: "差不多先生傳",
   lead: "讀胡適幽默卻發人深省的寓言諷刺傳記，看「差不多」如何一步步釀成大禍，學會凡事精確負責。",
-  examTabNote: "8 題素養練習",
+  examTabNote: "4 題素養練習",
   media: {
     ...mediaPaths("c05", "c05_pocket_watch.jpg"),
     audioDesc: "紅糖白糖差不多、十字千字差不多、人醫牛醫差不多？胡適帶你用幽默故事看穿敷衍的代價！",

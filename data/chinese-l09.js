@@ -44,7 +44,7 @@ export const CHI_L09 = {
   unitWord: "課",
   title: "下雨天，真好",
   lead: "在琦君《紅紗燈》的溫柔筆觸中聽見童年雨聲，體會以「雨」串聯今昔的結構美感與深摯母女親情。",
-  examTabNote: "8 題素養練習",
+  examTabNote: "4 題素養練習",
   media: {
     ...mediaPaths("c11", "c11_rainy_porch.jpg"),
     audioDesc: "同樣的一場雨，小時候有母親陪伴覺得真好，長大後獨自聽雨卻滿懷思念！一起走進琦君溫柔的記憶長廊。",

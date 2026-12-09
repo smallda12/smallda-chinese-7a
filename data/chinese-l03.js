@@ -45,7 +45,7 @@ export const CHI_L03 = {
   unitWord: "課",
   title: "吃冰的滋味",
   lead: "品味古蒙仁筆下的感官摹寫與今昔映襯，從一碗傳統刨冰看見早期臺灣的誠信與純樸人情。",
-  examTabNote: "8 題素養練習",
+  examTabNote: "4 題素養練習",
   media: {
     ...mediaPaths("c03", "c03_traditional_ice.jpg"),
     audioDesc: "紅豆、綠豆、粉圓加黑糖水！跟著古蒙仁體驗視覺、聽覺與味覺交織的懷舊吃冰記憶！",
